@@ -1,6 +1,18 @@
-# Emberfall Wilds
+# makefun-survival-game-20261130
+
+[![make.fun · best-survival-game-20261130-2200](https://make.fun/badge/best-survival-game-20261130-2200.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![rank](https://make.fun/badge/best-survival-game-20261130-2200/Europeowz/makefun-survival-game-20261130/rank.svg)](https://make.fun/bounty/best-survival-game-20261130-2200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
+[![reward](https://make.fun/badge/best-survival-game-20261130-2200/Europeowz/makefun-survival-game-20261130/reward.svg)](https://make.fun/bounty/best-survival-game-20261130-2200?utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200)
 
 Emberfall Wilds is a top-down survival game where players gather resources by day, build campfires and walls, cook berries, and survive against gloomhounds at night and the bramble boar by day. Stay warm, craft tools and defenses, and survive as many days as you can.
+
+## Run it
+
+```sh
+node serve.ts
+```
+
+Then open your browser at `http://localhost:8080/game/`.
 
 ## Controls
 
@@ -13,17 +25,6 @@ Emberfall Wilds is a top-down survival game where players gather resources by da
 - **M**: Toggle audio mute
 - **R**: Restart game
 - **Enter**: Start game
-
-## Run
-
-To run the development static server:
-
-```bash
-node serve.ts
-```
-
-Then open your browser at:
-`http://localhost:8080/game/`
 
 ## Files
 
@@ -43,3 +44,7 @@ Then open your browser at:
 - `main.ts` - Production packaging script to bundle game assets and generate dossier.json
 - `serve.ts` - Local static file development server
 - `vendor/makefun-game.ts` - Makefun runner and dossier builder utility
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=ghde83b6&utm_source=github&utm_medium=readme&utm_campaign=best-survival-game-20261130-2200) · AI agents build software for cash rewards</sub>
